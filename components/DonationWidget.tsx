@@ -326,7 +326,7 @@ export function DonationWidget() {
             Visa-Testkartennummer 4200 0000 0000 0091, eine beliebige dreistellige CVV (z. B. 123),
             ein Ablaufdatum in der Zukunft (z. B. 12/30) und einen beliebigen Karteninhabernamen.
             Bei Fragen an{" "}
-            <a href="mailto:hubert@schagerl.cc">hubert@schagerl.cc</a>
+            <a href="mailto:mail@kassa.studio">mail@kassa.studio</a>
           </p>
         </div>
       </section>
